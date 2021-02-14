@@ -8,7 +8,7 @@
 # CAD drawings and renderings
 
 # Motors and Wheels
-* Pololu gear motors as described in [motion]
+* Pololu gear motors as described in [motion](motion)
 * Pololu aluminum brackets to attach to frame
 * Pololu skate wheel adapters
 * Front and read casters (height?)
